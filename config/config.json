@@ -12,7 +12,7 @@
     "ai": {
         "enabled": true,
         "use_online": true,
-        "gemini_api_key": "AIzaSyBzmz9uuFGttYQmNP7jHp2RBOFwzpCRE4c",
+        "gemini_api_key": "YOUR GEMINI API KEY",
         "fallback_model": "llama3",
         "ollama_url": "http://localhost:11434"
     },
