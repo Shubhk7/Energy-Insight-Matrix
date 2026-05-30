@@ -1,0 +1,5 @@
+C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/CMakeFiles/EnergyInsightMatrix.dir
+C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/CMakeFiles/EnergyInsightMatrix_autogen_timestamp_deps.dir
+C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/CMakeFiles/EnergyInsightMatrix_autogen.dir

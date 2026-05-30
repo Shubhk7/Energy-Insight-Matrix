@@ -1,0 +1,3 @@
+set(__QT_DEPLOY_TARGET_EnergyInsightMatrix_FILE C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/EnergyInsightMatrix.exe)
+set(__QT_DEPLOY_TARGET_EnergyInsightMatrix_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_EnergyInsightMatrix_RUNTIME_DLLS C:/Qt/6.11.0/msvc2022_64/bin/Qt6Networkd.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Chartsd.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6OpenGLWidgetsd.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Widgetsd.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6OpenGLd.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Guid.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Cored.dll)

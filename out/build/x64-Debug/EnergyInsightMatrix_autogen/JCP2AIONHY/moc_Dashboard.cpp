@@ -1,0 +1,237 @@
+/****************************************************************************
+** Meta object code from reading C++ file 'Dashboard.h'
+**
+** Created by: The Qt Meta Object Compiler version 69 (Qt 6.11.0)
+**
+** WARNING! All changes made in this file will be lost!
+*****************************************************************************/
+
+#include "../../../../../include/ui/Dashboard.h"
+#include <QtGui/qtextcursor.h>
+#include <QtCore/qmetatype.h>
+
+#include <QtCore/qtmochelpers.h>
+
+#include <memory>
+
+
+#include <QtCore/qxptype_traits.h>
+#if !defined(Q_MOC_OUTPUT_REVISION)
+#error "The header file 'Dashboard.h' doesn't include <QObject>."
+#elif Q_MOC_OUTPUT_REVISION != 69
+#error "This file was generated using the moc from 6.11.0. It"
+#error "cannot be used with the include files from this version of Qt."
+#error "(The moc has changed too much.)"
+#endif
+
+#ifndef Q_CONSTINIT
+#define Q_CONSTINIT
+#endif
+
+QT_WARNING_PUSH
+QT_WARNING_DISABLE_DEPRECATED
+QT_WARNING_DISABLE_GCC("-Wuseless-cast")
+namespace {
+struct qt_meta_tag_ZN9DashboardE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto Dashboard::qt_create_metaobjectdata<qt_meta_tag_ZN9DashboardE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "Dashboard",
+        "datasetRequested",
+        "",
+        "datasetId",
+        "datasetRefreshRequested",
+        "themeToggled",
+        "dark",
+        "aiInsightRequested",
+        "chartExpandRequested",
+        "chartIndex",
+        "chartTypeChangeRequested",
+        "newType",
+        "compareRequested",
+        "countryFilterChanged",
+        "countries",
+        "onLoadClicked",
+        "onRefreshClicked",
+        "onThemeToggled",
+        "checked"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+        // Signal 'datasetRequested'
+        QtMocHelpers::SignalData<void(QString)>(1, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QString, 3 },
+        }}),
+        // Signal 'datasetRefreshRequested'
+        QtMocHelpers::SignalData<void(QString)>(4, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QString, 3 },
+        }}),
+        // Signal 'themeToggled'
+        QtMocHelpers::SignalData<void(bool)>(5, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Bool, 6 },
+        }}),
+        // Signal 'aiInsightRequested'
+        QtMocHelpers::SignalData<void(QString)>(7, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QString, 3 },
+        }}),
+        // Signal 'chartExpandRequested'
+        QtMocHelpers::SignalData<void(int)>(8, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 9 },
+        }}),
+        // Signal 'chartTypeChangeRequested'
+        QtMocHelpers::SignalData<void(int, QString)>(10, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 9 }, { QMetaType::QString, 11 },
+        }}),
+        // Signal 'compareRequested'
+        QtMocHelpers::SignalData<void()>(12, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'countryFilterChanged'
+        QtMocHelpers::SignalData<void(QStringList)>(13, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QStringList, 14 },
+        }}),
+        // Slot 'onLoadClicked'
+        QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onRefreshClicked'
+        QtMocHelpers::SlotData<void()>(16, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onThemeToggled'
+        QtMocHelpers::SlotData<void(bool)>(17, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Bool, 18 },
+        }}),
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<Dashboard, qt_meta_tag_ZN9DashboardE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject Dashboard::staticMetaObject = { {
+    QMetaObject::SuperData::link<QMainWindow::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN9DashboardE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN9DashboardE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN9DashboardE_t>.metaTypes,
+    nullptr
+} };
+
+void Dashboard::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<Dashboard *>(_o);
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        switch (_id) {
+        case 0: _t->datasetRequested((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
+        case 1: _t->datasetRefreshRequested((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
+        case 2: _t->themeToggled((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        case 3: _t->aiInsightRequested((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
+        case 4: _t->chartExpandRequested((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 5: _t->chartTypeChangeRequested((*reinterpret_cast<std::add_pointer_t<int>>(_a[1])),(*reinterpret_cast<std::add_pointer_t<QString>>(_a[2]))); break;
+        case 6: _t->compareRequested(); break;
+        case 7: _t->countryFilterChanged((*reinterpret_cast<std::add_pointer_t<QStringList>>(_a[1]))); break;
+        case 8: _t->onLoadClicked(); break;
+        case 9: _t->onRefreshClicked(); break;
+        case 10: _t->onThemeToggled((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        default: ;
+        }
+    }
+    if (_c == QMetaObject::IndexOfMethod) {
+        if (QtMocHelpers::indexOfMethod<void (Dashboard::*)(QString )>(_a, &Dashboard::datasetRequested, 0))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Dashboard::*)(QString )>(_a, &Dashboard::datasetRefreshRequested, 1))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Dashboard::*)(bool )>(_a, &Dashboard::themeToggled, 2))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Dashboard::*)(QString )>(_a, &Dashboard::aiInsightRequested, 3))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Dashboard::*)(int )>(_a, &Dashboard::chartExpandRequested, 4))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Dashboard::*)(int , QString )>(_a, &Dashboard::chartTypeChangeRequested, 5))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Dashboard::*)()>(_a, &Dashboard::compareRequested, 6))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Dashboard::*)(QStringList )>(_a, &Dashboard::countryFilterChanged, 7))
+            return;
+    }
+}
+
+const QMetaObject *Dashboard::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *Dashboard::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN9DashboardE_t>.strings))
+        return static_cast<void*>(this);
+    return QMainWindow::qt_metacast(_clname);
+}
+
+int Dashboard::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = QMainWindow::qt_metacall(_c, _id, _a);
+    if (_id < 0)
+        return _id;
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        if (_id < 11)
+            qt_static_metacall(this, _c, _id, _a);
+        _id -= 11;
+    }
+    if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+        if (_id < 11)
+            *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
+        _id -= 11;
+    }
+    return _id;
+}
+
+// SIGNAL 0
+void Dashboard::datasetRequested(QString _t1)
+{
+    QMetaObject::activate<void>(this, &staticMetaObject, 0, nullptr, _t1);
+}
+
+// SIGNAL 1
+void Dashboard::datasetRefreshRequested(QString _t1)
+{
+    QMetaObject::activate<void>(this, &staticMetaObject, 1, nullptr, _t1);
+}
+
+// SIGNAL 2
+void Dashboard::themeToggled(bool _t1)
+{
+    QMetaObject::activate<void>(this, &staticMetaObject, 2, nullptr, _t1);
+}
+
+// SIGNAL 3
+void Dashboard::aiInsightRequested(QString _t1)
+{
+    QMetaObject::activate<void>(this, &staticMetaObject, 3, nullptr, _t1);
+}
+
+// SIGNAL 4
+void Dashboard::chartExpandRequested(int _t1)
+{
+    QMetaObject::activate<void>(this, &staticMetaObject, 4, nullptr, _t1);
+}
+
+// SIGNAL 5
+void Dashboard::chartTypeChangeRequested(int _t1, QString _t2)
+{
+    QMetaObject::activate<void>(this, &staticMetaObject, 5, nullptr, _t1, _t2);
+}
+
+// SIGNAL 6
+void Dashboard::compareRequested()
+{
+    QMetaObject::activate(this, &staticMetaObject, 6, nullptr);
+}
+
+// SIGNAL 7
+void Dashboard::countryFilterChanged(QStringList _t1)
+{
+    QMetaObject::activate<void>(this, &staticMetaObject, 7, nullptr, _t1);
+}
+QT_WARNING_POP

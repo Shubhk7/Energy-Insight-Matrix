@@ -1,0 +1,82 @@
+# ninja log v6
+37	4501	8014275145650729	EnergyInsightMatrix_autogen/timestamp	2f9c61cbf14415d3
+37	4501	8014275145650729	EnergyInsightMatrix_autogen/mocs_compilation.cpp	2f9c61cbf14415d3
+37	4501	8014275145650729	C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/EnergyInsightMatrix_autogen/timestamp	2f9c61cbf14415d3
+37	4501	8014275145650729	C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/EnergyInsightMatrix_autogen/mocs_compilation.cpp	2f9c61cbf14415d3
+4570	10191	8014275147963340	CMakeFiles/EnergyInsightMatrix.dir/src/data/CSVParser.cpp.obj	bafc35e83e964687
+4558	10779	8014275147869214	CMakeFiles/EnergyInsightMatrix.dir/src/core/NetworkManager.cpp.obj	8901dad45f7e895c
+4584	11127	8014275148105414	CMakeFiles/EnergyInsightMatrix.dir/src/data/SecondaryCSVParser.cpp.obj	cabfa4276e8c6f08
+4540	11161	8014275147663155	CMakeFiles/EnergyInsightMatrix.dir/src/core/AIManager.cpp.obj	bca1cd9846119729
+4576	12078	8014275148029389	CMakeFiles/EnergyInsightMatrix.dir/src/data/CacheManager.cpp.obj	33ba4592c594e7ed
+4601	12097	8014275148274875	CMakeFiles/EnergyInsightMatrix.dir/src/ui/ChartCard.cpp.obj	a3afa323eddb23e4
+4547	12272	8014275147738504	CMakeFiles/EnergyInsightMatrix.dir/src/core/DatasetManager.cpp.obj	75bf7e9abad17e83
+4623	12414	8014275148500067	CMakeFiles/EnergyInsightMatrix.dir/src/ui/CountryFilterWidget.cpp.obj	605937efe15b0760
+4609	12432	8014275148351728	CMakeFiles/EnergyInsightMatrix.dir/src/ui/ChatPanel.cpp.obj	cf4c8f352068bf10
+4534	12757	8014275147594274	CMakeFiles/EnergyInsightMatrix.dir/src/charts/ChartBuilder.cpp.obj	fc7a629194bd73f6
+4630	12842	8014275148565973	CMakeFiles/EnergyInsightMatrix.dir/src/ui/Dashboard.cpp.obj	87fcb8415b1cbaa8
+4617	13077	8014275148434357	CMakeFiles/EnergyInsightMatrix.dir/src/ui/CompareView.cpp.obj	ebbdbba9ef54143a
+4592	13310	8014275148188264	CMakeFiles/EnergyInsightMatrix.dir/src/main.cpp.obj	d8e4dcfeb101ba11
+4522	14573	8014275147485925	CMakeFiles/EnergyInsightMatrix.dir/EnergyInsightMatrix_autogen/mocs_compilation.cpp.obj	d3cac2d9d36fcf57
+11162	16856	8014275213885041	CMakeFiles/EnergyInsightMatrix.dir/src/utils/Helpers.cpp.obj	d32d9ff0b5d2b381
+11128	17258	8014275213546127	CMakeFiles/EnergyInsightMatrix.dir/src/utils/Config.cpp.obj	8dc1aba939856525
+10780	17348	8014275210070511	CMakeFiles/EnergyInsightMatrix.dir/src/ui/HoverChartView.cpp.obj	f00cd767ee7c06fe
+10193	17663	8014275204203317	CMakeFiles/EnergyInsightMatrix.dir/src/ui/DetailView.cpp.obj	cc761fb920400c66
+17664	20479	8014275278895501	EnergyInsightMatrix.exe	74a558df44de169d
+141	213	8015204352736509	CMakeFiles/clean.additional	8397e2cd25e26b36
+214	254	8015204353456323	clean	8c45b54705a541e8
+26	55	8015205987612388	CMakeFiles/clean.additional	8397e2cd25e26b36
+56	74	8015205987901858	clean	8c45b54705a541e8
+20	47	8015216064057864	CMakeFiles/clean.additional	8397e2cd25e26b36
+48	66	8015216064338439	clean	8c45b54705a541e8
+22	53	8015216674224375	CMakeFiles/clean.additional	8397e2cd25e26b36
+53	77	8015216674531482	clean	8c45b54705a541e8
+69	114	8015220183077289	CMakeFiles/clean.additional	8397e2cd25e26b36
+115	133	8015220183536880	clean	8c45b54705a541e8
+84	4890	8015220258985621	EnergyInsightMatrix_autogen/timestamp	2f9c61cbf14415d3
+84	4890	8015220258985621	EnergyInsightMatrix_autogen/mocs_compilation.cpp	2f9c61cbf14415d3
+84	4890	8015220258985621	C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/EnergyInsightMatrix_autogen/timestamp	2f9c61cbf14415d3
+84	4890	8015220258985621	C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/EnergyInsightMatrix_autogen/mocs_compilation.cpp	2f9c61cbf14415d3
+4921	10017	8015220260253739	CMakeFiles/EnergyInsightMatrix.dir/src/data/CSVParser.cpp.obj	bafc35e83e964687
+4915	10554	8015220260183068	CMakeFiles/EnergyInsightMatrix.dir/src/core/NetworkManager.cpp.obj	8901dad45f7e895c
+4934	10628	8015220260377677	CMakeFiles/EnergyInsightMatrix.dir/src/data/SecondaryCSVParser.cpp.obj	cabfa4276e8c6f08
+4903	11025	8015220260072721	CMakeFiles/EnergyInsightMatrix.dir/src/core/AIManager.cpp.obj	bca1cd9846119729
+4954	11266	8015220260582332	CMakeFiles/EnergyInsightMatrix.dir/src/ui/ChatPanel.cpp.obj	cf4c8f352068bf10
+4927	11465	8015220260313728	CMakeFiles/EnergyInsightMatrix.dir/src/data/CacheManager.cpp.obj	33ba4592c594e7ed
+4975	11723	8015220260789860	CMakeFiles/EnergyInsightMatrix.dir/src/ui/CountryFilterWidget.cpp.obj	605937efe15b0760
+4948	11795	8015220260514391	CMakeFiles/EnergyInsightMatrix.dir/src/ui/ChartCard.cpp.obj	a3afa323eddb23e4
+4909	11848	8015220260130105	CMakeFiles/EnergyInsightMatrix.dir/src/core/DatasetManager.cpp.obj	75bf7e9abad17e83
+4969	11972	8015220260728414	CMakeFiles/EnergyInsightMatrix.dir/src/ui/CompareView.cpp.obj	ebbdbba9ef54143a
+4898	11986	8015220260015398	CMakeFiles/EnergyInsightMatrix.dir/src/charts/ChartBuilder.cpp.obj	fc7a629194bd73f6
+4980	12417	8015220260835315	CMakeFiles/EnergyInsightMatrix.dir/src/ui/Dashboard.cpp.obj	87fcb8415b1cbaa8
+4942	12603	8015220260454379	CMakeFiles/EnergyInsightMatrix.dir/src/main.cpp.obj	d8e4dcfeb101ba11
+4893	12860	8015220259963586	CMakeFiles/EnergyInsightMatrix.dir/EnergyInsightMatrix_autogen/mocs_compilation.cpp.obj	d3cac2d9d36fcf57
+11026	14305	8015220321304659	CMakeFiles/EnergyInsightMatrix.dir/src/utils/Helpers.cpp.obj	d32d9ff0b5d2b381
+10629	14316	8015220317328771	CMakeFiles/EnergyInsightMatrix.dir/src/utils/Config.cpp.obj	8dc1aba939856525
+10555	14394	8015220316587739	CMakeFiles/EnergyInsightMatrix.dir/src/ui/HoverChartView.cpp.obj	f00cd767ee7c06fe
+10018	14668	8015220311228510	CMakeFiles/EnergyInsightMatrix.dir/src/ui/DetailView.cpp.obj	cc761fb920400c66
+14669	17135	8015220357729711	EnergyInsightMatrix.exe	74a558df44de169d
+34	89	8015227266058356	CMakeFiles/clean.additional	8397e2cd25e26b36
+90	129	8015227266612455	clean	8c45b54705a541e8
+74	1306	8015227313735839	EnergyInsightMatrix_autogen/timestamp	2f9c61cbf14415d3
+74	1306	8015227313735839	EnergyInsightMatrix_autogen/mocs_compilation.cpp	2f9c61cbf14415d3
+74	1306	8015227313735839	C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/EnergyInsightMatrix_autogen/timestamp	2f9c61cbf14415d3
+74	1306	8015227313735839	C:/Users/SHUBH KASHYAP/OneDrive/Desktop/PROGRAMMING/Hackathons/Global Energy Consumption Dashboard/Energy-Insight-Matrix/out/build/x64-Debug/EnergyInsightMatrix_autogen/mocs_compilation.cpp	2f9c61cbf14415d3
+1342	7427	8015227315258945	CMakeFiles/EnergyInsightMatrix.dir/src/data/CSVParser.cpp.obj	bafc35e83e964687
+1336	7618	8015227315193156	CMakeFiles/EnergyInsightMatrix.dir/src/core/NetworkManager.cpp.obj	8901dad45f7e895c
+1355	7739	8015227315389759	CMakeFiles/EnergyInsightMatrix.dir/src/data/SecondaryCSVParser.cpp.obj	cabfa4276e8c6f08
+1322	7875	8015227315057280	CMakeFiles/EnergyInsightMatrix.dir/src/core/AIManager.cpp.obj	bca1cd9846119729
+1349	8457	8015227315333933	CMakeFiles/EnergyInsightMatrix.dir/src/data/CacheManager.cpp.obj	33ba4592c594e7ed
+1329	8823	8015227315129832	CMakeFiles/EnergyInsightMatrix.dir/src/core/DatasetManager.cpp.obj	75bf7e9abad17e83
+1376	8835	8015227315605068	CMakeFiles/EnergyInsightMatrix.dir/src/ui/ChatPanel.cpp.obj	cf4c8f352068bf10
+1369	8941	8015227315537921	CMakeFiles/EnergyInsightMatrix.dir/src/ui/ChartCard.cpp.obj	a3afa323eddb23e4
+1390	8957	8015227315742036	CMakeFiles/EnergyInsightMatrix.dir/src/ui/CountryFilterWidget.cpp.obj	605937efe15b0760
+1315	9098	8015227314993404	CMakeFiles/EnergyInsightMatrix.dir/src/charts/ChartBuilder.cpp.obj	fc7a629194bd73f6
+1383	9296	8015227315677152	CMakeFiles/EnergyInsightMatrix.dir/src/ui/CompareView.cpp.obj	ebbdbba9ef54143a
+1397	9342	8015227315808259	CMakeFiles/EnergyInsightMatrix.dir/src/ui/Dashboard.cpp.obj	87fcb8415b1cbaa8
+1363	9718	8015227315467575	CMakeFiles/EnergyInsightMatrix.dir/src/main.cpp.obj	d8e4dcfeb101ba11
+1309	10073	8015227314929329	CMakeFiles/EnergyInsightMatrix.dir/EnergyInsightMatrix_autogen/mocs_compilation.cpp.obj	d3cac2d9d36fcf57
+7876	11449	8015227380602526	CMakeFiles/EnergyInsightMatrix.dir/src/utils/Helpers.cpp.obj	d32d9ff0b5d2b381
+7740	11574	8015227379243202	CMakeFiles/EnergyInsightMatrix.dir/src/utils/Config.cpp.obj	8dc1aba939856525
+7619	11727	8015227378033960	CMakeFiles/EnergyInsightMatrix.dir/src/ui/HoverChartView.cpp.obj	f00cd767ee7c06fe
+7428	12124	8015227376119403	CMakeFiles/EnergyInsightMatrix.dir/src/ui/DetailView.cpp.obj	cc761fb920400c66
+12125	13118	8015227423086559	EnergyInsightMatrix.exe	74a558df44de169d

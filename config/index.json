@@ -1,0 +1,441 @@
+{
+    "version": "3.1",
+    "last_updated": "2026-05-24",
+    "base_urls": {
+        "primary":  "https://shubhk7.github.io/global-energy-data-api/",
+        "fallback": "https://raw.githubusercontent.com/Shubhk7/global-energy-data-api/main/"
+    },
+    "datasets": [
+        {
+            "id": "energy_by_source",
+            "name": "Energy by Source",
+            "category": "primary",
+            "group": "energy",
+            "path": "api/v1/primary/energy/energy_by_source.csv",
+            "source": "OWID",
+            "format": "long",
+            "meta": {
+                "description": "Breakdown of global energy consumption by source over time (TWh)",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "coal": "Coal (TWh)",
+                    "oil": "Oil (TWh)",
+                    "gas": "Gas (TWh)",
+                    "wind": "Wind (TWh)",
+                    "hydropower": "Hydropower (TWh)",
+                    "solar": "Solar (TWh)",
+                    "nuclear": "Nuclear (TWh)",
+                    "biofuels": "Biofuels (TWh)",
+                    "other renewables": "Other Renewables (TWh)"
+                },
+                "units": "TWh",
+                "time_range": { "start": 1965, "end": 2023 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "stacked_area",
+                "x_axis": "year", "y_axis": "energy", "stacked": true
+            }
+        },
+
+        {
+            "id": "emissions_global",
+            "name": "Global CO₂ Emissions",
+            "category": "primary",
+            "group": "emissions",
+            "path": "api/v1/primary/emissions/emissions_global.csv",
+            "source": "OWID",
+            "format": "long",
+            "meta": {
+                "description": "CO₂ emissions per capita by country over time",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "co₂ emissions per capita": "CO₂ Emissions per Capita (t)"
+                },
+                "units": "Tonnes CO₂ per capita",
+                "time_range": { "start": 1949, "end": 2023 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "line",
+                "x_axis": "year", "y_axis": "co2"
+            }
+        },
+
+        {
+            "id": "electricity_mix_global",
+            "name": "Electricity Mix (Global)",
+            "category": "primary",
+            "group": "electricity",
+            "path": "api/v1/primary/electricity/electricity_mix_global.csv",
+            "source": "Ember",
+            "format": "long",
+            "meta": {
+                "description": "Global electricity generation mix by source (TWh)",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "coal": "Coal (TWh)",
+                    "oil": "Oil (TWh)",
+                    "gas": "Gas (TWh)",
+                    "nuclear": "Nuclear (TWh)",
+                    "hydro": "Hydro (TWh)",
+                    "solar": "Solar (TWh)",
+                    "wind": "Wind (TWh)",
+                    "other_renewables": "Other Renewables (TWh)",
+                    "bioenergy": "Bioenergy (TWh)"
+                },
+                "units": "TWh",
+                "time_range": { "start": 2000, "end": 2023 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "stacked_area",
+                "x_axis": "year", "y_axis": "electricity", "stacked": true
+            }
+        },
+
+        {
+            "id": "per_capita_energy",
+            "name": "Per Capita Energy",
+            "category": "primary",
+            "group": "energy",
+            "path": "api/v1/primary/per_capita/per_capita_energy.csv",
+            "source": "OWID",
+            "format": "long",
+            "meta": {
+                "description": "Per capita primary energy consumption by country (kWh)",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "per capita energy consumption": "Per Capita Energy (kWh)"
+                },
+                "units": "kWh per person",
+                "time_range": { "start": 1980, "end": 2023 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "line",
+                "x_axis": "year", "y_axis": "energy_per_capita"
+            }
+        },
+
+        {
+            "id": "fossil_fuel",
+            "name": "Fossil Fuel Consumption",
+            "category": "primary",
+            "group": "energy",
+            "path": "api/v1/primary/energy/fossil_fuel.csv",
+            "source": "OWID",
+            "format": "long",
+            "meta": {
+                "description": "Fossil fuel energy consumption by type over time (TWh)",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "coal": "Coal (TWh)",
+                    "oil": "Oil (TWh)",
+                    "gas": "Gas (TWh)"
+                },
+                "units": "TWh",
+                "time_range": { "start": 1965, "end": 2023 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "stacked_area",
+                "x_axis": "year", "y_axis": "energy", "stacked": true
+            }
+        },
+
+        {
+            "id": "nuclear_energy",
+            "name": "Nuclear Energy",
+            "category": "primary",
+            "group": "energy",
+            "path": "api/v1/primary/energy/nuclear_energy.csv",
+            "source": "OWID",
+            "format": "long",
+            "meta": {
+                "description": "Nuclear energy consumption by country over time (TWh)",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "nuclear": "Nuclear (TWh)"
+                },
+                "units": "TWh",
+                "time_range": { "start": 1965, "end": 2023 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "line",
+                "x_axis": "year", "y_axis": "nuclear"
+            }
+        },
+
+        {
+            "id": "water_stress",
+            "name": "Water Stress",
+            "category": "primary",
+            "group": "water",
+            "path": "api/v1/primary/water/water_stress.csv",
+            "source": "OWID",
+            "format": "long",
+            "meta": {
+                "description": "Freshwater withdrawal as % of available resources",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "level of water stress: freshwater withdrawal as a proportion of available freshwater resources (%) - no breakdown": "Water Stress (%)"
+                },
+                "units": "% of available freshwater",
+                "time_range": { "start": 1975, "end": 2020 },
+                "update_frequency": "5-yearly"
+            },
+            "visualization": {
+                "default_chart": "line",
+                "x_axis": "year", "y_axis": "water_stress"
+            }
+        },
+
+        {
+            "id": "water_usage",
+            "name": "Water Usage",
+            "category": "primary",
+            "group": "water",
+            "path": "api/v1/primary/water/water_usage.csv",
+            "source": "OWID",
+            "format": "long",
+            "meta": {
+                "description": "Annual freshwater withdrawals by country (m³)",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "annual freshwater withdrawals": "Annual Freshwater Withdrawals (m³)"
+                },
+                "units": "Cubic metres",
+                "time_range": { "start": 1975, "end": 2020 },
+                "update_frequency": "5-yearly"
+            },
+            "visualization": {
+                "default_chart": "line",
+                "x_axis": "year", "y_axis": "water_usage"
+            }
+        },
+
+        {
+            "id": "primary_energy_srwe",
+            "name": "Primary Energy (BP/SRWE)",
+            "category": "secondary",
+            "group": "energy",
+            "path": "api/v1/secondary/energy/primary_energy.csv",
+            "source": "BP/SRWE",
+            "format": "wide",
+            "metric_key": "primary_energy_ej",
+            "meta": {
+                "description": "Primary energy consumption by country, 1965–2024 (Exajoules)",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "primary_energy_ej": "Primary Energy (EJ)"
+                },
+                "units": "Exajoules",
+                "time_range": { "start": 1965, "end": 2024 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "line",
+                "x_axis": "year", "y_axis": "primary_energy_ej"
+            }
+        },
+
+        {
+            "id": "total_supply_srwe",
+            "name": "Total Energy Supply (BP/SRWE)",
+            "category": "secondary",
+            "group": "energy",
+            "path": "api/v1/secondary/supply/total_supply.csv",
+            "source": "BP/SRWE",
+            "format": "wide",
+            "metric_key": "total_supply_ej",
+            "meta": {
+                "description": "Total energy supply by country, 1965–2024 (Exajoules)",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "total_supply_ej": "Total Supply (EJ)"
+                },
+                "units": "Exajoules",
+                "time_range": { "start": 1965, "end": 2024 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "line",
+                "x_axis": "year", "y_axis": "total_supply_ej"
+            }
+        },
+
+        {
+            "id": "emissions_srwe",
+            "name": "CO₂ Emissions (BP/SRWE)",
+            "category": "secondary",
+            "group": "emissions",
+            "path": "api/v1/secondary/emissions/emissions_srwe.csv",
+            "source": "BP/SRWE",
+            "format": "wide",
+            "metric_key": "co2_mt",
+            "meta": {
+                "description": "CO₂ emissions by country, 1965–2024 (million tonnes)",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "co2_mt": "CO₂ Emissions (Mt)"
+                },
+                "units": "Million tonnes CO₂",
+                "time_range": { "start": 1965, "end": 2024 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "line",
+                "x_axis": "year", "y_axis": "co2_mt"
+            }
+        },
+
+        {
+            "id": "electricity_mix_srwe",
+            "name": "Electricity Mix (BP/SRWE)",
+            "category": "secondary",
+            "group": "electricity",
+            "path": "api/v1/secondary/electricity/electricity_mix_srwe.csv",
+            "source": "BP/SRWE",
+            "format": "wide_fuel_year",
+            "fuel_key_map": {
+                "Oil":           "oil_twh",
+                "Natural Gas":   "gas_twh",
+                "Coal":          "coal_twh",
+                "Nuclear":       "nuclear_twh",
+                "Hydro":         "hydro_twh",
+                "Renewables":    "renewables_twh"
+            },
+            "meta": {
+                "description": "Electricity generation by fuel type, latest year (TWh)",
+                "columns": {
+                    "entity":         "Country / Region",
+                    "year":           "Year",
+                    "oil_twh":        "Oil (TWh)",
+                    "gas_twh":        "Natural Gas (TWh)",
+                    "coal_twh":       "Coal (TWh)",
+                    "nuclear_twh":    "Nuclear (TWh)",
+                    "hydro_twh":      "Hydro (TWh)",
+                    "renewables_twh": "Renewables (TWh)"
+                },
+                "units": "Terawatt-hours",
+                "time_range": { "start": 2023, "end": 2024 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "stacked_bar",
+                "x_axis": "year", "y_axis": "twh", "stacked": true
+            }
+        },
+
+        {
+            "id": "energy_by_type_srwe",
+            "name": "Energy by Type (BP/SRWE)",
+            "category": "secondary",
+            "group": "energy",
+            "path": "api/v1/secondary/energy/energy_by_type.csv",
+            "source": "BP/SRWE",
+            "format": "wide_fuel_year",
+            "fuel_key_map": {
+                "Oil":           "oil_ej",
+                "Natural Gas":   "gas_ej",
+                "Coal":          "coal_ej",
+                "Nuclear":       "nuclear_ej",
+                "Hydro":         "hydro_ej",
+                "Renew":         "renewables_ej"
+            },
+            "meta": {
+                "description": "Primary energy consumption by fuel type, latest year (EJ)",
+                "columns": {
+                    "entity":         "Country / Region",
+                    "year":           "Year",
+                    "oil_ej":         "Oil (EJ)",
+                    "gas_ej":         "Natural Gas (EJ)",
+                    "coal_ej":        "Coal (EJ)",
+                    "nuclear_ej":     "Nuclear (EJ)",
+                    "hydro_ej":       "Hydro (EJ)",
+                    "renewables_ej":  "Renewables (EJ)"
+                },
+                "units": "Exajoules",
+                "time_range": { "start": 2023, "end": 2024 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "stacked_bar",
+                "x_axis": "year", "y_axis": "ej", "stacked": true
+            }
+        },
+
+        {
+            "id": "solar_srwe",
+            "name": "Solar Energy (BP/SRWE)",
+            "category": "secondary",
+            "group": "solar",
+            "paths": {
+                "consumption": "api/v1/secondary/solar/solar_consumption.csv",
+                "generation":  "api/v1/secondary/solar/solar_generation.csv"
+            },
+            "source": "BP/SRWE",
+            "format": "wide_merged",
+            "metric_keys": ["solar_ej", "solar_twh"],
+            "meta": {
+                "description": "Solar energy: consumption (EJ) and generation (TWh) by country, 2000–2024",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "solar_ej":  "Solar Consumption (EJ)",
+                    "solar_twh": "Solar Generation (TWh)"
+                },
+                "units": "EJ / TWh",
+                "time_range": { "start": 2000, "end": 2024 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "line",
+                "x_axis": "year", "y_axis": "solar"
+            }
+        },
+
+        {
+            "id": "wind_srwe",
+            "name": "Wind Energy (BP/SRWE)",
+            "category": "secondary",
+            "group": "wind",
+            "paths": {
+                "consumption": "api/v1/secondary/wind/wind_consumption.csv",
+                "generation":  "api/v1/secondary/wind/wind_generation.csv"
+            },
+            "source": "BP/SRWE",
+            "format": "wide_merged",
+            "metric_keys": ["wind_ej", "wind_twh"],
+            "meta": {
+                "description": "Wind energy: consumption (EJ) and generation (TWh) by country, 2000–2024",
+                "columns": {
+                    "entity": "Country / Region",
+                    "year": "Year",
+                    "wind_ej":  "Wind Consumption (EJ)",
+                    "wind_twh": "Wind Generation (TWh)"
+                },
+                "units": "EJ / TWh",
+                "time_range": { "start": 2000, "end": 2024 },
+                "update_frequency": "yearly"
+            },
+            "visualization": {
+                "default_chart": "line",
+                "x_axis": "year", "y_axis": "wind"
+            }
+        }
+    ]
+}

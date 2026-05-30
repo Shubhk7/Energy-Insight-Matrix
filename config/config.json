@@ -1,0 +1,29 @@
+{
+    "app": {
+        "name": "Energy Insight Matrix",
+        "version": "8.0",
+        "default_dataset": "energy_by_source"
+    },
+    "api": {
+        "index_file": "config/index.json",
+        "use_primary": true,
+        "timeout_ms": 10000
+    },
+    "ai": {
+        "enabled": true,
+        "use_online": true,
+        "gemini_api_key": "AIzaSyBzmz9uuFGttYQmNP7jHp2RBOFwzpCRE4c",
+        "fallback_model": "llama3",
+        "ollama_url": "http://localhost:11434"
+    },
+    "ui": {
+        "dark_mode": true,
+        "fullscreen": true,
+        "default_chart_type": "auto"
+    },
+    "cache": {
+        "enabled": true,
+        "directory": "cache/",
+        "use_binary_cache": true
+    }
+}
